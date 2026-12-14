@@ -1,0 +1,41 @@
+PassengerId,Survived,Name,Pclass,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+1,1,"Braund, Mr. Owen Harris",0,male,22.0,1,0,A/5 21171,7.25,,S
+2,1,"Cumings, Mrs. John Bradley",1,female,38.0,1,0,PC 17599,71.2833,C85,C
+3,1,"Heikkinen, Miss. Laina",1,female,26.0,0,0,STON/O2. 3101282,7.925,,S
+4,1,"Futrelle, Mrs. Jacques Heath",1,female,35.0,1,0,113803,53.1,C123,S
+5,1,"Allen, Mr. William Henry",0,male,35.0,0,0,373450,8.05,,S
+6,1,"Moran, Mr. James",0,male,,0,0,330877,8.4583,,Q
+7,1,"McCarthy, Mr. Timothy J",0,male,54.0,0,0,17463,51.8625,E46,S
+8,1,"Palsson, Master. Gosta Leonard",0,male,2.0,3,1,349909,21.075,,S
+9,1,"Johnson, Mrs. Oscar W",1,female,27.0,0,2,347742,11.1333,,S
+10,1,"Nasser, Mrs. Nicholas",1,female,14.0,1,0,237736,30.0708,,C
+11,1,"Sandstrom, Miss. Marguerite",1,female,4.0,1,1,PP 9549,16.7,G6,S
+12,1,"Bonnell, Miss. Elizabeth",1,female,58.0,0,0,113783,26.55,C103,S
+13,1,"Saundercock, Mr. William Henry",0,male,20.0,0,0,A/5. 2151,8.05,,S
+14,1,"Andersson, Mr. Anders Johan",0,male,39.0,1,5,347082,31.275,,S
+15,1,"Vestrom, Miss. Hulda Amanda",0,female,14.0,0,0,350406,7.8542,,S
+16,1,"Hewlett, Mrs. (Mary D Kingcome)",1,female,55.0,0,0,248706,16.0,,S
+17,1,"Rice, Master. Eugene",0,male,2.0,4,1,382652,29.125,,Q
+18,1,"Williams, Mr. Charles Eugene",0,male,,0,0,244373,13.0,,S
+19,1,"Vander Planke, Mrs. Julius",0,female,31.0,1,0,345764,18.0,,S
+20,1,"Masselmani, Mrs. Fatima",1,female,25.0,0,0,2649,7.225,,C
+21,0,"Flegel, Mr. Louis",0,male,32.0,0,0,113789,7.8958,,S
+22,0,"Carter, Miss. Lucile",1,female,30.0,1,2,113760,41.5792,,C
+23,0,"Meyer, Mr. Edgar",0,male,28.0,0,0,PC 17604,7.8958,,C
+24,0,"Graham, Mrs. William",1,female,19.0,0,0,112053,30.0,B4,S
+25,0,"Kraeff, Mr. Theodor",0,male,,0,0,349253,7.8958,,S
+26,0,"Ford, Mr. William",0,male,38.0,3,1,W./C. 6608,7.775,,S
+27,0,"Baclini, Miss. Helene",1,female,3.0,2,1,2666,19.2583,,C
+28,0,"Panula, Mr. Jaako",0,male,39.0,0,5,3101295,29.125,,S
+29,0,"O'Dwyer, Miss. Ellen",1,female,,0,0,330959,7.8792,,Q
+30,0,"Glynn, Miss. Mary",1,female,21.0,0,0,335677,7.75,,Q
+31,0,"Moubarek, Master. Gerios",0,male,7.0,1,1,2661,15.2458,,C
+32,0,"Lennon, Mr. Denis",0,male,45.0,0,0,370371,7.75,,Q
+33,0,"Wick, Miss. Mary",1,female,24.0,0,0,36928,13.0,,S
+34,0,"Sage, Mr. Douglas",0,male,,8,2,CA. 2343,69.55,,S
+35,0,"Harris, Mr. Henry",0,male,29.0,0,0,W./C. 14208,8.05,,S
+36,0,"Skoog, Miss. Margit",0,female,11.0,4,2,347088,31.275,,S
+37,0,"Elias, Mr. Joseph",0,male,26.0,0,0,2695,7.2292,,C
+38,0,"Icard, Miss. Amelie",1,female,38.0,0,0,SC/PARIS 2149,7.2292,,C
+39,0,"Jensen, Mr. Hans P",0,male,33.0,0,0,350034,7.8958,,S
+40,0,"Fortune, Mr. Charles Alexander",0,male,64.0,1,4,19950,263.0,C23 C25 C27,S
